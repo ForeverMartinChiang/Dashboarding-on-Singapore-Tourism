@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Singapore Tourism Board | Regional Growth & Recovery</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f8;--paper:#fff;--ink:#142e42;--muted:#526575;--grid:#dce4e9;--navy:#15384f;--accent:#007e87;--sea:#087f8c;--amer:#3966b0;--eur:#9265a9;--oce:#bd6508;--afr:#a03a67}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--navy);color:white;padding:35px max(24px,calc((100vw - 1280px)/2));border-bottom:5px solid #47b4b0}
+.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:650}header .eyebrow{color:#a9d7d9}
+h1{font-size:clamp(26px,3.4vw,42px);font-weight:650;line-height:1.17;letter-spacing:-.025em;margin:12px 0}
+header p{max-width:840px;color:#d7e5ee;margin:0}main{max-width:1328px;margin:auto;padding:26px 24px 48px}
+h2,h3,p{margin-top:0}h2{font-size:20px;line-height:1.3;letter-spacing:-.015em;margin-bottom:9px}h3{font-size:16px;line-height:1.4;margin-bottom:8px}
+.strategy{display:grid;grid-template-columns:2fr 1fr;gap:30px;padding:0 0 23px;border-bottom:1px solid var(--grid)}
+.strategy h2{font-size:23px;max-width:860px}.strategy p{margin:7px 0 0}.scope{font-size:13px;color:var(--muted)}
+.toolbar{display:flex;align-items:end;gap:16px;flex-wrap:wrap;margin:23px 0}.toolbar label{display:grid;gap:5px;font-size:12px;font-weight:600}
+select,button{font:inherit;color:var(--ink);border:1px solid #b9c8d1;background:white;border-radius:5px;padding:9px 12px;min-height:42px}
+button{cursor:pointer}button:hover{background:#e9f3f4}select:focus-visible,button:focus-visible{outline:3px solid #6bbbc2;outline-offset:2px}
+.toolbar .period-label{margin-right:auto;font-size:14px}.period-label strong{display:block;font-size:20px}.muted{color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:23px}.kpi{background:var(--paper);padding:20px 23px;border-top:3px solid var(--accent)}
+.kpi .kicker{font-size:12px;font-weight:650;letter-spacing:.045em;text-transform:uppercase}.kpi .value{font-size:36px;line-height:1.2;font-weight:650;margin:9px 0}.kpi p{font-size:13px;margin-bottom:0;color:var(--muted)}
+.number{font-variant-numeric:tabular-nums}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+.panel{background:var(--paper);padding:22px;min-width:0}.panel .caption{font-size:13px;color:var(--muted);margin-bottom:12px}.wide{margin-bottom:22px}
+.chart{width:100%;min-width:0}.chart svg{display:block;width:100%;overflow:hidden}.chart text{font-family:inherit;font-size:12px;fill:var(--ink)}
+.chart .grid{stroke:var(--grid);stroke-width:1}.chart .axis{stroke:#aab9c4;stroke-width:1}.chart .reference{stroke:#61778a;stroke-width:1.3;stroke-dasharray:4 4}
+.chart .axislabel{font-size:12px;fill:var(--muted)}.chart .line{fill:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}.chart .hit{fill:transparent;cursor:crosshair}
+.legend{display:flex;gap:7px 16px;flex-wrap:wrap;margin:9px 0 12px;font-size:13px}.legend button{background:transparent;border:0;border-radius:0;padding:3px 0;min-height:30px;font-size:13px}.legend button[aria-pressed="false"]{opacity:.4;text-decoration:line-through}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.readout{font-size:12px;min-height:26px;color:var(--muted);margin-top:7px;display:flex;flex-wrap:wrap;gap:4px 16px}.readout b{color:var(--ink)}
+.method-line{font-size:12px;color:var(--muted);margin:8px 0 0}.signal{font-size:14px;padding:13px 0;border-top:1px solid var(--grid);margin-bottom:0}
+.action-intro{display:flex;justify-content:space-between;align-items:start;gap:18px;margin-bottom:15px}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.action{border-top:3px solid var(--grid);padding-top:14px}.action .label{font-size:11px;font-weight:650;letter-spacing:.08em;color:var(--accent);text-transform:uppercase}.action p{font-size:14px;margin:8px 0}.action .evidence{font-size:13px;color:var(--muted)}
+.scroll-table{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:11px 10px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--muted)}tfoot{font-weight:600}.tag{font-size:11px;border:1px solid #b7ceca;background:#eef7f3;border-radius:3px;padding:3px 5px;white-space:nowrap;color:#285b50}
+details{border-top:1px solid var(--grid);padding:17px 0}summary{cursor:pointer;font-weight:600}details .notes{font-size:13px;color:var(--muted);max-width:1000px;margin-top:16px}details li{margin-bottom:7px}footer{font-size:12px;color:var(--muted);padding-top:14px;overflow-wrap:anywhere}
+@media(max-width:850px){.two,.strategy{grid-template-columns:1fr}.actions{grid-template-columns:1fr}.actions .action{margin-bottom:5px}.strategy{gap:14px}}
+@media(max-width:550px){main{padding:20px 14px}.panel{padding:17px 12px}.kpis{grid-template-columns:1fr;gap:9px}.kpi{padding:14px 18px}.kpi .value{font-size:30px}.toolbar{gap:10px}.toolbar .period-label{flex-basis:100%}.toolbar label{flex:1}.toolbar select{width:100%}.action-intro{display:block}header{padding:25px 18px}.readout{gap:5px 10px}}
+@media print{header{background:white;color:var(--ink);padding:0 0 16px}header p,header .eyebrow{color:var(--muted)}body{background:white}main{padding:18px 0}.toolbar button{display:none}.panel,.kpi{break-inside:avoid;padding:12px 0}.two{gap:20px}.chart svg{max-height:280px}details{display:block}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">STB Executive Committee · Workshop decision dashboard</div>
+<h1>Regional growth &amp; recovery</h1>
+<p>Singapore international visitor arrivals · January 2008–May 2026 · Seasonally adjusted monthly series</p>
+</header>
+<main>
+<section class="strategy" aria-labelledby="question">
+<div><div class="eyebrow muted">The strategic question</div><h2 id="question">Where should STB focus near-term marketing to recover visitor volume while diversifying growth across regional markets?</h2><p>Track long-run arrivals, identify markets gaining share, and distinguish growth opportunities from high-volume recovery priorities.</p></div>
+<div class="scope"><strong>Five regions available, not five proven emerging markets.</strong><br>Southeast Asia, Americas, Europe, Oceania and Africa are all five regional aggregates in this file. “Emerging” is an operational signal: positive YoY growth <em>and</em> a gain in share versus the matched 2019 period. Eligible regions are ranked by YoY growth; this is not a statistical or causal classification.</div>
+</section>
+<div class="toolbar">
+<div class="period-label"><span class="muted">Snapshot period</span><strong id="period-label"></strong><span id="volume-label" class="number"></span></div>
+<label>Reporting month<select id="month" aria-label="Reporting month"></select></label>
+<label>Comparison window<select id="window"><option value="ytd">Year to date</option><option value="month">Selected month</option></select></label>
+<button id="download" type="button">Download KPI data</button><button id="print" type="button">Print / save PDF</button>
+</div>
+<div class="kpis" aria-live="polite">
+<article class="kpi"><div class="kicker">01 · Year-over-year growth</div><div id="kpi-yoy" class="value number"></div><p id="kpi-yoy-note"></p></article>
+<article class="kpi"><div class="kicker">02 · Recovery vs. 2019</div><div id="kpi-recovery" class="value number"></div><p>All Singapore arrivals as a percentage of the matched 2019 period. 100% = the baseline.</p></article>
+<article class="kpi"><div class="kicker">03 · Regional market share</div><div id="kpi-share" class="value number"></div><p id="kpi-share-note"></p></article>
+</div>
+<div class="two">
+<section class="panel"><h2>1. Singapore's total visitor volume</h2><p class="caption">Monthly arrivals, all places of residence · full historical series</p><div class="legend"><span><span class="dot" style="background:#15384f"></span>All Singapore arrivals</span></div><div id="total-chart" class="chart"></div><div id="total-readout" class="readout"></div><p class="method-line">Shaded interval: January 2020–January 2022, during the pandemic disruption. The monthly observations are retained.</p></section>
+<section class="panel"><h2>2. How the five regional markets evolved</h2><p class="caption">Monthly arrivals · common scale preserves differences in volume</p><div id="region-legend" class="legend"></div><div id="regional-chart" class="chart"></div><div id="regional-readout" class="readout"></div><p class="method-line">Select a region in the legend to show or hide its line. Hover or tap either trend chart for exact monthly values; use the reporting-month control for a keyboard-accessible recent snapshot.</p></section>
+</div>
+<div class="two">
+<section class="panel"><h2>3. Which regions are growing?</h2><p class="caption snapshot"></p><div id="growth-chart" class="chart"></div><p class="method-line">KPI 1 = (selected-period arrivals ÷ matched prior-year arrivals − 1) × 100.</p></section>
+<section class="panel"><h2>4. Which regions have regained 2019 volume?</h2><p class="caption snapshot"></p><div id="recovery-chart" class="chart"></div><p class="method-line">KPI 2 = selected-period arrivals ÷ matched 2019 arrivals × 100. Dashed line = 100%.</p></section>
+</div>
+<section class="panel wide"><h2>5. Where has market share shifted?</h2><p class="caption">Share of all Singapore arrivals · matched 2019 period versus the selected period</p><div class="legend"><span>○ Matched 2019 period</span><span>● Selected period</span><span class="muted">Right-hand labels: share change in percentage points</span></div><div id="share-chart" class="chart"></div><p class="method-line">KPI 3 = regional arrivals ÷ the file's total Singapore arrivals × 100. The five regions cover only part of total arrivals. These are descriptive ratios of seasonally adjusted series, not a reconciled 100% composition.</p><p id="signal-summary" class="signal"></p></section>
+<section class="panel wide">
+<div class="action-intro"><div><div class="eyebrow muted">Recommended committee decision</div><h2>Approve a 90-day, measured marketing pilot</h2></div><span class="scope">Decision evidence is fixed at Jan–May 2026.<br>Historical snapshot selections do not change this recommendation.</span></div>
+<div class="actions">
+<article class="action"><div class="label">01 · Protect the volume base</div><h3>Prioritize recovery in Southeast Asia</h3><p class="evidence">Jan–May arrivals: <strong>2,223,013</strong> · YoY <strong>−4.3%</strong> · 2019 recovery <strong>82.8%</strong> · share <strong>32.1%</strong>. Arrivals decreased by 100,134 versus the same months of 2025.</p><p>Make Southeast Asia the lead recovery workstream. Ask market teams to identify weak origin markets and test short-break packages with airline and travel partners before committing broader spend.</p></article>
+<article class="action"><div class="label">02 · Diversify selectively</div><h3>Test Americas and Africa acquisition</h3><p class="evidence">Americas: <strong>+3.3% YoY</strong>, <strong>+1.08 pp</strong> share versus 2019. Africa: <strong>+14.6% YoY</strong>, <strong>+0.10 pp</strong> share, but only <strong>0.53%</strong> of total arrivals.</p><p>Run a scalable Americas pilot and a smaller, capped Africa discovery pilot. Select target countries only after checking country-level demand, connectivity and visitor-spend data; a fast growth rate alone does not justify a large budget.</p></article>
+<article class="action"><div class="label">03 · Set an evidence gate</div><h3>Release further funding after review</h3><p class="evidence">Total Jan–May arrivals are <strong>−1.5% YoY</strong> and <strong>88.8%</strong> of 2019. Europe and Oceania also show negative YoY growth despite gains in share.</p><p>Review at 30, 60 and 90 days. Use holdout markets or audiences and track incremental bookings, cost per incremental booking and visitor spend. Scale only after positive incremental results against an agreed cost ceiling; these outcomes are not available in this CSV.</p></article>
+</div>
+<p class="method-line">These are proposed actions based on descriptive signals. Arrival data alone cannot establish campaign effects or justify visa-policy or infrastructure changes.</p>
+</section>
+<section class="panel wide"><h2>Audit table: the numbers behind the charts</h2><p class="caption" id="table-caption"></p><div class="scroll-table"><table><thead><tr><th scope="col">Region</th><th scope="col">Arrivals</th><th scope="col">YoY</th><th scope="col">2019 index</th><th scope="col">Share</th><th scope="col">Share change</th><th scope="col">Emerging signal</th></tr></thead><tbody id="audit-body"></tbody><tfoot id="audit-total"></tfoot></table></div></section>
+<details open><summary>Definitions, scope &amp; data checks</summary><div class="notes">
+<ul>
+<li><strong>Source:</strong> user-provided InternationalVisitorArrivalsByPlaceOfResidenceMonthlySeasonallyAdjusted.csv. Seasonally adjusted status follows the supplied filename; the file has no separate source-methodology notes. Arrivals measure visits, not unique people or tourism receipts.</li>
+<li><strong>Coverage:</strong> 4,862 records, 22 place-of-residence series and 221 months (January 2008–May 2026). The dashboard uses the total series and five regional aggregates: 1,326 source observations. Labels are trimmed; dates are sorted chronologically. No numeric values were imputed, interpolated or removed.</li>
+<li><strong>Data checks:</strong> no missing or non-integer arrivals, no negative values, no duplicate market–month keys; every source series has all 221 months. The CSV is already in long format. Source totals include 1,573,351 in May 2019 and 1,317,195 in May 2026.</li>
+<li><strong>Time comparisons:</strong> selected month compares the same month across years. Year-to-date uses January through the reporting month in every comparison year. The default compares Jan–May 2026 with Jan–May 2025 and Jan–May 2019; partial 2026 is never compared with a full year.</li>
+<li><strong>Recovery baseline:</strong> 2019 is the explicit pre-pandemic reference. “Pre-2023” is not a defined baseline. Ratios for year-to-date are calculated from period sums, not averages of monthly percentages. Period sums are sums of seasonally adjusted monthly values, not unadjusted official annual totals.</li>
+<li><strong>Hierarchy:</strong> do not add total, regional and country rows together. Countries can be nested within regions. These five regional aggregates are not a complete partition of all origins; no missing “rest of world” values are invented. Independently adjusted series may not add exactly.</li>
+<li><strong>Interpretation:</strong> share gains can occur while absolute arrivals fall. A small base can produce a large growth rate. COVID-era disruption is preserved in the trend charts; zero denominators would return “N/A,” not infinity. Recent snapshot comparisons start in 2023.</li>
+</ul></div></details>
+<footer>Workshop analysis for the Singapore Tourism Board · Data through May 2026 · Self-contained HTML; charts and calculations run locally. Not an official STB publication.</footer>
+<noscript><p>This interactive dashboard requires JavaScript. Enable JavaScript to view the embedded data and charts.</p></noscript>
+</main>
+<script id="stb-data" type="application/json">{"names":["Total International Visitor Arrivals By Place Of Residence","Southeast Asia","Americas","Europe","Oceania","Africa"],"months":["2008-01","2008-02","2008-03","2008-04","2008-05","2008-06","2008-07","2008-08","2008-09","2008-10","2008-11","2008-12","2009-01","2009-02","2009-03","2009-04","2009-05","2009-06","2009-07","2009-08","2009-09","2009-10","2009-11","2009-12","2010-01","2010-02","2010-03","2010-04","2010-05","2010-06","2010-07","2010-08","2010-09","2010-10","2010-11","2010-12","2011-01","2011-02","2011-03","2011-04","2011-05","2011-06","2011-07","2011-08","2011-09","2011-10","2011-11","2011-12","2012-01","2012-02","2012-03","2012-04","2012-05","2012-06","2012-07","2012-08","2012-09","2012-10","2012-11","2012-12","2013-01","2013-02","2013-03","2013-04","2013-05","2013-06","2013-07","2013-08","2013-09","2013-10","2013-11","2013-12","2014-01","2014-02","2014-03","2014-04","2014-05","2014-06","2014-07","2014-08","2014-09","2014-10","2014-11","2014-12","2015-01","2015-02","2015-03","2015-04","2015-05","2015-06","2015-07","2015-08","2015-09","2015-10","2015-11","2015-12","2016-01","2016-02","2016-03","2016-04","2016-05","2016-06","2016-07","2016-08","2016-09","2016-10","2016-11","2016-12","2017-01","2017-02","2017-03","2017-04","2017-05","2017-06","2017-07","2017-08","2017-09","2017-10","2017-11","2017-12","2018-01","2018-02","2018-03","2018-04","2018-05","2018-06","2018-07","2018-08","2018-09","2018-10","2018-11","2018-12","2019-01","2019-02","2019-03","2019-04","2019-05","2019-06","2019-07","2019-08","2019-09","2019-10","2019-11","2019-12","2020-01","2020-02","2020-03","2020-04","2020-05","2020-06","2020-07","2020-08","2020-09","2020-10","2020-11","2020-12","2021-01","2021-02","2021-03","2021-04","2021-05","2021-06","2021-07","2021-08","2021-09","2021-10","2021-11","2021-12","2022-01","2022-02","2022-03","2022-04","2022-05","2022-06","2022-07","2022-08","2022-09","2022-10","2022-11","2022-12","2023-01","2023-02","2023-03","2023-04","2023-05","2023-06","2023-07","2023-08","2023-09","2023-10","2023-11","2023-12","2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05"],"values":[[896038,883462,887334,840593,867685,843709,829123,814357,828007,823270,804863,817742,766758,752319,768578,785632,756426,775848,797067,811752,849897,859184,881261,894074,905362,920129,901860,944091,978204,977769,988741,958125,1006738,1005881,1034837,1040965,1048072,1053166,1041324,1106110,1085439,1109054,1150475,1111523,1118111,1123153,1110550,1127248,1170052,1201221,1205925,1205751,1178112,1195220,1159631,1186650,1179331,1243294,1322416,1264698,1263604,1275970,1329818,1283118,1321212,1338753,1281181,1324809,1331062,1260889,1295505,1273866,1306816,1289296,1255519,1252687,1242917,1240653,1232279,1242333,1248939,1267365,1252746,1272087,1209179,1231606,1164189,1212920,1258033,1256045,1299065,1336920,1284819,1315918,1319750,1337296,1362382,1372096,1368953,1392752,1397563,1350365,1377959,1367546,1295202,1308129,1352731,1423074,1420521,1413714,1442287,1460771,1416070,1423221,1438035,1443130,1486084,1481325,1523582,1490286,1513851,1533624,1538369,1534953,1542161,1569118,1531629,1566703,1581504,1544678,1525803,1535353,1576903,1536710,1509885,1597879,1573351,1562970,1582506,1627335,1628468,1601932,1656615,1664469,1630318,737766,226664,762,889,2338,5989,8308,10681,14013,16003,23693,23853,18407,26397,26628,13998,10253,15808,14827,21294,25234,44886,92059,56518,68244,116471,305692,429985,575823,626934,680049,856624,856913,895164,927518,883448,967410,975988,1124367,1192848,1199645,1213808,1205952,1238375,1184414,1217067,1238024,1365442,1400308,1404536,1343950,1362010,1341029,1365306,1396699,1391725,1386880,1375172,1413732,1556359,1363681,1233292,1411971,1460477,1353470,1431629,1448121,1377635,1455057,1442800,1387072,1423435,1473811,1312609,1393047,1317195],[305427,310945,317046,297074,296904,289510,292007,290204,299547,288144,290678,301595,267904,279855,287309,291195,288487,299204,299949,302456,322286,328901,350454,358054,364424,367115,358900,387115,402097,404501,421091,381010,431250,428629,425693,439970,433475,453502,439291,451594,439957,456935,465045,456472,458587,455387,448522,461297,466869,511651,491026,488338,475990,468388,453706,478207,465770,483480,522079,488418,495016,485759,529450,492307,511079,522624,486906,543785,515405,531970,541559,512673,531475,523240,517630,506803,520805,524864,499489,486074,506532,503659,494036,504475,476874,461161,457738,472944,485268,478003,479673,480366,478178,483045,483664,497252,503449,518373,506705,508692,519180,482258,498028,485279,471498,489088,493924,518924,510678,513470,540551,546570,488771,499116,510785,517292,521604,517138,532754,525671,529434,540261,547928,548735,528346,564522,535412,548384,549375,547164,542792,534468,527337,534890,535811,550124,537014,540609,559799,558494,555625,566741,597604,559076,568044,289320,89534,503,504,1089,2070,3023,4055,6481,6856,7583,7260,6625,7442,7322,3932,1532,1753,2062,2974,6555,13813,26197,18590,21369,42556,139149,178765,262228,296564,338347,365607,381784,382745,387436,375803,425198,432034,431847,455571,461480,468001,463467,435943,443035,445404,440152,501223,478227,558151,446220,427962,437356,432849,432822,453662,452132,463857,469589,486267,461864,442027,459544,473445,447865,444688,448513,456961,463512,464088,450854,460449,425653,460910,446246,429755],[44313,44787,44387,42630,42766,42050,42284,40997,40196,41739,39541,39746,37258,34966,36194,38599,37362,38440,39579,41123,39507,41302,43717,40839,41706,41240,40390,45067,44065,45240,44505,46026,44595,46140,44288,43467,45265,44606,48406,47316,47388,46418,48112,45882,47933,48876,48851,45937,49114,51255,51016,49312,51409,50859,51167,50339,52588,52673,53456,54807,54005,52917,52340,54957,52707,54410,53095,54743,55461,53140,52798,52482,52337,56037,56458,51645,51473,49223,51517,53421,54940,51776,52988,53760,54728,54578,54696,52174,53631,54059,53710,56400,55240,58137,55443,55275,55799,55060,53575,55792,56866,55262,56227,55740,56232,59055,60394,61095,61731,62411,60995,59074,61188,63569,63052,62224,63457,61156,73718,65460,67135,72360,72119,73661,69848,68986,72173,71499,73231,70335,75162,74800,75748,74308,77403,80317,77185,79696,83019,84218,82906,77819,82421,87427,85754,49456,13376,14,42,150,413,595,560,574,517,573,555,510,506,747,369,240,722,1173,1079,1240,2194,4032,2448,4306,5738,16248,26729,36234,43887,51536,57030,56842,59432,59616,60501,65814,65027,67657,74643,70259,75486,73567,76876,69525,76863,74610,71409,76499,75416,76336,78005,76918,76215,79260,79354,80413,81696,75242,84792,82277,83279,82137,70561,78232,79966,78871,74654,81635,82777,84325,84747,80176,88016,90449,73070],[108345,106666,111077,108385,112013,110508,110213,109067,111009,109897,108411,114696,104706,100941,102793,109099,107164,110978,111660,112709,113332,115536,114417,109469,111179,112315,114665,115660,118892,115839,112145,115824,109797,113893,123034,114689,111705,107933,111534,122413,114008,114102,117652,115661,120852,118798,124392,126520,130972,131777,131348,126783,120420,126434,126259,123893,128772,128018,128489,127397,129472,127847,134783,125440,135203,138218,134313,136078,134422,134351,132844,134701,135051,136659,133096,141864,135307,132389,127690,135773,140949,134258,131849,134426,130495,127541,128301,128608,134783,135427,139852,141745,138772,145816,146170,145452,146214,143383,146528,141816,142575,132479,141582,145674,143225,156165,146816,150099,147011,155100,152658,159396,149301,153948,154057,154687,158009,159954,162372,152111,166263,167046,171313,163594,168707,170553,176932,177457,178849,176729,173611,179916,182768,175534,172029,176190,166060,170588,173081,175291,176858,180079,186359,201188,191973,144328,54436,45,122,415,848,911,1104,1182,1001,1320,1389,925,874,986,659,442,870,1282,2484,3809,5957,10496,5963,8581,11787,32049,55150,75399,81849,92046,109839,114170,114924,115371,114703,123959,130766,131443,146888,139242,140617,142465,149749,146775,149430,153298,160973,160720,159746,155037,161895,158765,161916,165921,162772,167431,173474,171956,170837,168935,156352,174051,172347,171846,187951,184405,165342,179897,173448,182033,175315,179239,163045,158557,153304],[80686,80733,81327,74787,82323,81020,78914,79754,78672,80879,78379,79966,76109,77355,70749,74901,73550,72687,76591,80648,78117,84659,88026,83229,83538,83355,82045,79705,79375,82284,82619,83225,84371,80655,82417,86043,88778,87134,85728,99294,95366,96004,92650,91126,89238,89886,91910,87539,86822,98308,92216,93734,93348,104847,99674,99024,104068,107062,108173,104296,105333,104919,110899,104077,107492,103848,106435,98952,106855,103849,102522,106774,108501,106097,94950,108703,102247,95882,100966,102496,99301,94557,95518,97631,100221,100379,90927,91211,98146,99264,94267,104531,99856,106104,101808,100137,100019,95729,97820,100900,88075,94321,100332,100152,94638,95484,97256,99501,99548,113223,107536,102463,98801,102699,102951,96282,102489,101817,108154,103377,98807,101902,110130,105681,107532,110118,108113,107365,109437,106267,97973,103729,104361,108407,96389,116849,113092,107753,109719,110636,112143,108952,115261,116458,110259,90690,24929,13,21,68,140,201,195,284,543,869,473,389,378,281,347,256,322,412,321,326,1869,4910,2849,6537,9756,28396,41358,56749,68516,73639,82918,84245,87102,88188,86294,110821,100784,104014,109380,110855,102976,108706,109040,103536,110760,112296,106853,118645,123019,109286,109862,109533,111830,114770,116346,117287,115996,120784,120072,122783,112224,130082,122687,116207,125255,117380,114899,132206,128400,124537,120697,115171,122823,127275,112986],[8353,7589,7964,7467,7304,7532,7452,8150,7429,7468,6884,6763,6521,6164,5827,5749,6282,6545,6698,6408,6156,6463,6632,6559,6370,6709,6207,6132,6325,5892,5885,6974,6325,6109,6188,6264,6825,5873,5793,6127,5750,6107,6977,5634,6013,6273,5714,5832,5923,6138,6121,5705,5619,6023,5487,5436,5695,5181,5690,5312,5574,5539,5997,4561,5635,6462,5277,5189,6304,5250,5139,5686,5113,6370,5189,5598,5329,5504,5796,5843,5299,4507,5659,5652,5620,5442,5452,5694,5744,5204,5551,5561,5786,6323,5496,5358,5615,5479,6510,5639,6122,5429,5778,5942,5883,6518,6556,6315,6625,6217,6081,6554,5994,6237,6266,6329,5937,6093,6758,6829,6669,6846,7405,6841,6151,6948,7770,7043,6495,6641,6169,7734,6477,6281,6920,6932,6847,7842,7308,7385,8173,7199,7604,9767,9601,4223,1591,3,1,10,19,49,41,52,40,37,40,47,42,35,58,9,30,48,42,75,82,45,109,78,151,894,1538,2504,2510,2538,3624,3951,4480,3841,4433,5053,5001,5388,5205,5313,5686,5313,5481,5521,5295,5330,5831,5601,6269,5035,7944,6373,5754,6050,6127,5608,6082,6831,6483,6016,6066,6589,6729,6549,8092,8217,6688,8792,8231,8326,7272,6633,7549,7531,7552]]}</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("stb-data").textContent);
+const N=["All Singapore arrivals"].concat(D.names.slice(1));
+const C=["#15384f","#087f8c","#3966b0","#9265a9","#bd6508","#a03a67"];
+const selectedRegions=new Set([1,2,3,4,5]);
+const el=id=>document.getElementById(id);
+const int=n=>new Intl.NumberFormat("en-SG").format(Math.round(n));
+const pct=n=>Number.isFinite(n)?n.toFixed(1)+"%":"N/A";
+const signed=n=>Number.isFinite(n)?(n>0?"+":n<0?"−":"")+Math.abs(n).toFixed(1):"N/A";
+const monthName=m=>new Date(m+"-01T00:00:00Z").toLocaleDateString("en-GB",{month:"short",year:"numeric",timeZone:"UTC"});
+const compact=n=>n>=1000000?(n/1000000).toFixed(1)+"m":n>=1000?Math.round(n/1000)+"k":String(Math.round(n));
+function indices(year,endMonth,ytd){return D.months.map((m,i)=>m.startsWith(year+"-")&&(ytd?+m.slice(5)<=endMonth:+m.slice(5)===endMonth)?i:-1).filter(i=>i>=0);}
+function periodSum(series,year,endMonth,ytd){const idx=indices(year,endMonth,ytd);if(idx.length!==(ytd?endMonth:1))return NaN;return idx.reduce((s,i)=>s+D.values[series][i],0);}
+function metrics(month,windowMode){
+ const y=+month.slice(0,4),m=+month.slice(5),ytd=windowMode==="ytd";
+ const total=periodSum(0,y,m,ytd),totalBase=periodSum(0,2019,m,ytd);
+ return N.map((name,i)=>{
+  const current=periodSum(i,y,m,ytd),prior=periodSum(i,y-1,m,ytd),base=periodSum(i,2019,m,ytd);
+  const yoy=prior>0?(current/prior-1)*100:NaN,recovery=base>0?current/base*100:NaN;
+  const share=total>0?current/total*100:NaN,baseShare=totalBase>0?base/totalBase*100:NaN;
+  return {i,name,current,prior,base,yoy,recovery,share,baseShare,gain:share-baseShare,emerging:i>0&&yoy>0&&share>baseShare};
+ });
+}
+function periodText(month,mode){return mode==="month"||month.slice(5)==="01"?monthName(month):"Jan–"+monthName(month);}
+function svgText(x,y,text,anchor,extra){return '<text x="'+x+'" y="'+y+'" text-anchor="'+(anchor||"start")+'" '+(extra||"")+'>'+text+'</text>';}
+function line(x1,y1,x2,y2,cls,extra){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" class="'+cls+'" '+(extra||"")+'/>';}
+function svgStart(w,h,title){return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" height="'+h+'" role="img" aria-label="'+title+'"><title>'+title+'</title>';}
+function setupBox(id,h,left,right){const w=Math.max(280,el(id).clientWidth);return {w,h,l:left||68,r:w-(right||20),t:22,b:h-53};}
+function niceTop(v){if(v<=0)return 1;const p=Math.pow(10,Math.floor(Math.log10(v))),s=v/p;return (s<=1?1:s<=2?2:s<=2.5?2.5:s<=5?5:10)*p;}
+function lineChart(id,series,readout){
+ const B=setupBox(id,300,67,20),{w,h,l,r,t,b}=B,max=niceTop(Math.max(1,...series.flatMap(i=>D.values[i]))*1.03);
+ const X=i=>l+i/(D.months.length-1)*(r-l),Y=v=>b-v/max*(b-t);
+ let s=svgStart(w,h,id==="total-chart"?"All Singapore monthly visitor arrivals, January 2008 to May 2026":"Five regional monthly visitor-arrival trends, January 2008 to May 2026");
+ s+='<defs><clipPath id="'+id+'-clip"><rect x="'+l+'" y="'+t+'" width="'+(r-l)+'" height="'+(b-t)+'"/></clipPath></defs>';
+ for(let j=0;j<=4;j++){let v=max*j/4,yy=Y(v);s+=line(l,yy,r,yy,"grid")+svgText(l-9,yy+4,compact(v),"end");}
+ const years=w<430?["2008-01","2017-01","2026-05"]:["2008-01","2012-01","2016-01","2020-01","2026-05"];
+ years.forEach((m,k)=>{let xx=X(D.months.indexOf(m));s+=svgText(xx,b+22,m.slice(0,4),k===0?"start":k===years.length-1?"end":"middle");});
+ s+=svgText((l+r)/2,h-5,"Month","middle",'class="axislabel"')+svgText(17,(t+b)/2,"Arrivals","middle",'class="axislabel" transform="rotate(-90 17 '+((t+b)/2)+')"');
+ s+='<g clip-path="url(#'+id+'-clip)">';
+ const covidX=X(D.months.indexOf("2020-01")),covidEnd=X(D.months.indexOf("2022-01"));
+ s+='<rect x="'+covidX+'" y="'+t+'" width="'+(covidEnd-covidX)+'" height="'+(b-t)+'" fill="#e5ebef" opacity=".55"/>';
+ series.forEach(i=>{const path=D.values[i].map((v,k)=>(k?"L":"M")+X(k).toFixed(2)+","+Y(v).toFixed(2)).join(" ");s+='<path class="line" stroke="'+C[i]+'" d="'+path+'"/>';});
+ s+='</g>';
+ s+=line(X(D.months.indexOf(el("month").value)),t,X(D.months.indexOf(el("month").value)),b,"reference",'id="'+id+'-guide"');
+ s+='<rect class="hit" x="'+l+'" y="'+t+'" width="'+(r-l)+'" height="'+(b-t)+'"/></svg>';
+ el(id).innerHTML=s;
+ const show=k=>{el(id+"-guide").setAttribute("x1",X(k));el(id+"-guide").setAttribute("x2",X(k));el(readout).innerHTML="<b>"+monthName(D.months[k])+"</b>"+series.map(i=>'<span><span class="dot" style="background:'+C[i]+'"></span>'+N[i]+": <b>"+int(D.values[i][k])+"</b></span>").join("");};
+ show(D.months.indexOf(el("month").value));
+ const hit=el(id).querySelector(".hit");
+ const point=event=>{const rect=el(id).querySelector("svg").getBoundingClientRect(),px=(event.clientX-rect.left)*w/rect.width;show(Math.max(0,Math.min(D.months.length-1,Math.round((px-l)/(r-l)*(D.months.length-1)))));};
+ hit.addEventListener("pointermove",point);hit.addEventListener("pointerdown",point);
+}
+function barChart(id,rows,key){
+ const {w,h,l,r,t,b}=setupBox(id,290,112,55);
+ const vals=rows.map(d=>d[key]).filter(Number.isFinite),lo=Math.min(0,...vals),hi=Math.max(key==="recovery"?100:1,...vals),span=hi-lo;
+ const min=lo<0?Math.floor(lo-span*.12):0,max=Math.ceil(hi+span*.16);
+ const X=v=>l+(v-min)/(max-min)*(r-l),rowH=(b-t)/5;
+ let s=svgStart(w,h,key==="yoy"?"Year-over-year growth by region":"Recovery index by region, matched 2019 equals 100");
+ const ticks=key==="recovery"?[0,50,100,150,200].filter(v=>v<=max):[min,0,max].filter((v,i,a)=>a.findIndex(x=>Math.abs(x-v)<.001)===i);
+ ticks.forEach(v=>{s+=line(X(v),t,X(v),b,"grid")+svgText(X(v),b+22,Math.round(v)+"%","middle");});
+ if(key==="recovery")s+=line(X(100),t,X(100),b,"reference");
+ s+=line(X(0),t,X(0),b,"axis");
+ rows.forEach((d,k)=>{const yy=t+rowH*k+rowH/2,v=d[key];
+ s+=svgText(l-12,yy+4,d.name,"end");
+ if(Number.isFinite(v)){const xx=X(Math.min(0,v)),wid=Math.max(.8,Math.abs(X(v)-X(0)));
+ s+='<rect x="'+xx+'" y="'+(yy-10)+'" width="'+wid+'" height="20" fill="'+C[d.i]+'"><title>'+d.name+": "+(key==="yoy"?signed(v):v.toFixed(1))+'%</title></rect>';
+ s+=svgText(r+10,yy+4,(key==="yoy"?signed(v):v.toFixed(1))+"%","start");
+ }else s+=svgText(r+10,yy+4,"N/A");
+ });
+ s+=svgText((l+r)/2,h-4,key==="yoy"?"Change vs. prior year (%)":"2019 baseline index (%)","middle",'class="axislabel"');
+ el(id).innerHTML=s+"</svg>";
+}
+function shareChart(rows){
+ const {w,h,l,r,t,b}=setupBox("share-chart",295,112,76),max=niceTop(Math.max(...rows.map(d=>Math.max(d.share,d.baseShare)))*1.13),X=v=>l+v/max*(r-l),rh=(b-t)/5;
+ let s=svgStart(w,h,"Regional shares of Singapore arrivals compared with matched 2019 periods");
+ const ticks=w<450?2:5;
+ for(let j=0;j<=ticks;j++){let v=max*j/ticks;s+=line(X(v),t,X(v),b,"grid")+svgText(X(v),b+22,v.toFixed(0)+"%","middle");}
+ rows.forEach((d,k)=>{const yy=t+rh*(k+.5);
+ s+=svgText(l-12,yy+4,d.name,"end")+line(X(d.baseShare),yy,X(d.share),yy,"",'stroke="'+C[d.i]+'" stroke-width="3"');
+ s+='<circle cx="'+X(d.baseShare)+'" cy="'+yy+'" r="5" fill="white" stroke="'+C[d.i]+'" stroke-width="2"><title>'+d.name+" 2019 share: "+d.baseShare.toFixed(2)+'%</title></circle>';
+ s+='<circle cx="'+X(d.share)+'" cy="'+yy+'" r="5" fill="'+C[d.i]+'"><title>'+d.name+" selected share: "+d.share.toFixed(2)+'%</title></circle>';
+ s+=svgText(r+14,yy+4,signed(d.gain)+" pp");
+ });
+ s+=svgText((l+r)/2,h-4,"Share of all Singapore arrivals (%)","middle",'class="axislabel"');
+ el("share-chart").innerHTML=s+"</svg>";
+}
+let currentRows;
+function draw(){
+ const month=el("month").value,mode=el("window").value,period=periodText(month,mode);
+ currentRows=metrics(month,mode);
+ const total=currentRows[0],rows=currentRows.slice(1),cover=rows.reduce((s,d)=>s+d.share,0),gain=rows.reduce((s,d)=>s+d.gain,0);
+ el("period-label").textContent=period;el("volume-label").textContent=int(total.current)+" all-origin arrivals (seasonally adjusted)";
+ el("kpi-yoy").textContent=signed(total.yoy)+"%";
+ el("kpi-yoy-note").textContent="All Singapore arrivals vs. the matched prior-year period. Regional rates are shown below.";
+ el("kpi-recovery").textContent=pct(total.recovery);
+ el("kpi-share").textContent=pct(cover);
+ el("kpi-share-note").textContent="Combined share of the five displayed regions; "+signed(gain)+" percentage points vs. matched 2019.";
+ document.querySelectorAll(".snapshot").forEach(n=>n.textContent=period+" · matched comparison periods");
+ lineChart("total-chart",[0],"total-readout");lineChart("regional-chart",Array.from(selectedRegions),"regional-readout");
+ barChart("growth-chart",rows,"yoy");barChart("recovery-chart",rows,"recovery");shareChart(rows);
+ const candidates=rows.filter(d=>d.emerging).sort((a,b)=>b.yoy-a.yoy);
+ el("signal-summary").textContent=candidates.length?"Emerging signals in "+period+": "+candidates.map((d,i)=>(i+1)+". "+d.name+" ("+signed(d.yoy)+"% YoY; "+signed(d.gain)+" pp share vs. 2019)").join(" · ")+".":"No displayed region meets both emerging criteria in "+period+".";
+ el("table-caption").textContent=period+" · Share change is measured against the matched 2019 period. All figures are calculated from the embedded source data.";
+ function cells(d){return "<td>"+int(d.current)+"</td><td>"+signed(d.yoy)+"%</td><td>"+pct(d.recovery)+"</td><td>"+d.share.toFixed(2)+"%</td><td>"+signed(d.gain)+" pp</td>";}
+ el("audit-body").innerHTML=rows.map(d=>"<tr><th scope='row'>"+d.name+"</th>"+cells(d)+"<td>"+(d.emerging?"<span class='tag'>Growth + share gain</span>":"—")+"</td></tr>").join("");
+ el("audit-total").innerHTML="<tr><th scope='row'>All Singapore arrivals</th>"+cells(total)+"<td>Reference total</td></tr>";
+}
+D.months.filter(m=>m>="2023-01").forEach(m=>{const o=document.createElement("option");o.value=m;o.textContent=monthName(m);el("month").appendChild(o);});
+el("month").value="2026-05";
+for(let i=1;i<=5;i++){const button=document.createElement("button");button.type="button";button.setAttribute("aria-pressed","true");button.innerHTML='<span class="dot" style="background:'+C[i]+'"></span>'+N[i];button.addEventListener("click",()=>{if(selectedRegions.has(i)){if(selectedRegions.size===1)return;selectedRegions.delete(i);}else selectedRegions.add(i);button.setAttribute("aria-pressed",String(selectedRegions.has(i)));lineChart("regional-chart",Array.from(selectedRegions),"regional-readout");});el("region-legend").appendChild(button);}
+el("month").addEventListener("change",draw);el("window").addEventListener("change",draw);
+el("print").addEventListener("click",()=>window.print());
+el("download").addEventListener("click",()=>{
+ const header=["Region","Reporting_month","Window","Arrivals_SA","Prior_year_arrivals_SA","Matched_2019_arrivals_SA","YoY_pct","2019_index_pct","Share_pct","Share_change_pp_vs_2019","Emerging_signal"];
+ const records=currentRows.map(d=>[d.name,el("month").value,el("window").value,d.current,d.prior,d.base,d.yoy,d.recovery,d.share,d.gain,d.emerging].map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(","));
+ const blob=new Blob([header.join(",")+"\n"+records.join("\n")],{type:"text/csv;charset=utf-8;"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="STB-regional-KPIs-"+el("month").value+"-"+el("window").value+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+let oldWidth=0;new ResizeObserver(entries=>{const w=entries[0].contentRect.width;if(Math.abs(w-oldWidth)>1){oldWidth=w;draw();}}).observe(document.querySelector("main"));
+draw();
+</script>
+</body>
+</html>
